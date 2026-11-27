@@ -51,6 +51,8 @@ h1 {
 .tilt-city img {
   left: -200px;
   top: -200px;
+  width: 2615px;
+  height: 2328px;
 }
 
 .tilt-sign {
@@ -67,16 +69,22 @@ h1 {
 .layer-b {
   left: 1600px;
   top: 1000px;
+  width: 2600px;
+  height: 2300px;
 }
 
 .layer-c {
   left: 1750px;
   top: 700px;
+  width: 2150px;
+  height: 1900px;
 }
 
 .layer-logo {
   left: 2950px;
   top: 1650px;
+  width: 620px;
+  height: 390px;
 }
 
 .sway {
