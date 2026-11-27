@@ -20,12 +20,19 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
+<main class="viewport">
   <h1>Firefly is coming soon</h1>
-  <div class="scene">
-    <img src="assets/scene.webp" width="3840" height="2160" alt="">
-    <a class="back" href="https://bloomnetworks.net" aria-label="Back to Bloom"></a>
+  <div class="stage" id="stage">
+    <div class="sway sway-a"><div class="tilt tilt-city"><img src="assets/city-a.svg" alt=""></div></div>
+    <div class="sway sway-b"><img class="layer layer-b" src="assets/city-b.svg" alt=""></div>
+    <div class="sway sway-c"><img class="layer layer-c" src="assets/city-c.svg" alt=""></div>
+    <img class="layer layer-logo" src="assets/logo.svg" alt="">
+    <div class="tilt tilt-sign">
+      <img src="assets/sign.svg" alt="">
+      <a class="back" href="https://bloomnetworks.net" aria-label="Back to Bloom"></a>
+    </div>
   </div>
 </main>
+<script src="fit.js"></script>
 </body>
 </html>
